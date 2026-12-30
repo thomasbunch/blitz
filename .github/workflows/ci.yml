@@ -115,7 +115,7 @@ jobs:
           fi
       - run: rustup toolchain install
       - run: cargo fmt --all --check
-      - uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+      - uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
         with:
           tool: cargo-deny@0.20.2
       # Releases only accept these licenses (cargo-about with
