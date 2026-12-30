@@ -1001,7 +1001,7 @@ mod tests {
                 let _ = LocalFree(Some(HLOCAL(argv.cast())));
                 got
             };
-            assert_eq!(got.as_deref(), Some(arg), "{arg:?} as {line}");
+            assert_eq!(got.as_deref(), Some(arg), "{arg:?} as {}", line.display());
         }
     }
 
